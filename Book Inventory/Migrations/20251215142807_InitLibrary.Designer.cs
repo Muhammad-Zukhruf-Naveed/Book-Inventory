@@ -11,7 +11,7 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace Book_Inventory.Migrations
 {
     [DbContext(typeof(LibraryDbContext))]
-    [Migration("20251215064922_InitLibrary")]
+    [Migration("20251215142807_InitLibrary")]
     partial class InitLibrary
     {
         /// <inheritdoc />
